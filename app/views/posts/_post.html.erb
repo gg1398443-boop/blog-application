@@ -1,9 +1,11 @@
-<div class="container">
-  <div id="<%= dom_id post %>">
-    <strong><%= post.title %></strong>
+<div id="<%= dom_id post %>">
+  <div>
+  <h2><%= post.title %></h2>
+  <h4>Posted by <%= link_to post.user.name, post.user %></h4>
+  <h6>(<%= pluralize(post.views, "view") %>)</h6>
+  </div>
 
-    <div>
-      <%= post.body %>
-    </div>
+  <div>
+    <%= post.body %>
   </div>
 </div>
